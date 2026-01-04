@@ -1,0 +1,47 @@
+TC ID	Test Name	Type	Steps	Expected Result	Status	Priority
+TC01	Valid Login	Positive	1. Navigate to login page
+2. Enter username "Admin"
+3. Enter password "admin123"
+4. Click login button	User redirected to dashboard
+Dashboard header displayed	Pass	High
+TC02	Invalid Password	Negative	1. Navigate to login page
+2. Enter username "Admin"
+3. Enter password "wrongpass"
+4. Click login button	"Invalid credentials" error message displayed
+User remains on login page	Pass	High
+TC03	Blank Username	Negative	1. Navigate to login page
+2. Leave username field empty
+3. Enter password "admin123"
+4. Click login button	Validation error for required username
+User remains on login page	Pass	Medium
+TC04	Blank Password	Negative	1. Navigate to login page
+2. Enter username "Admin"
+3. Leave password field empty
+4. Click login button	Validation error for required password
+User remains on login page	Pass	Medium
+TC05	Blank Both Fields	Negative	1. Navigate to login page
+2. Leave both fields empty
+3. Click login button	Validation errors for both fields
+User remains on login page	Pass	Medium
+TC06	Logout Functionality	Functional	1. Login with valid credentials
+2. Click user dropdown
+3. Click logout button
+4. Verify redirect	User redirected to login page
+Login form displayed	Pass	High
+TC07	Case Sensitivity	Regression	1. Navigate to login page
+2. Enter username "admin" (lowercase)
+3. Enter password "admin123"
+4. Click login button	"Invalid credentials" error message
+Case sensitivity enforced	Pass	Medium
+TC08	Valid Login After Logout	Functional	1. Login with valid credentials
+2. Logout successfully
+3. Login again with same credentials	Second login successful
+Dashboard displayed again	Pass	High
+TC09	Password Field Masking	Security	1. Navigate to login page
+2. Enter password in password field
+3. Verify field masking	Password characters masked (•••••••)
+Password not visible on screen	Pass	Medium
+TC10	Enter Key Login	Functionality	1. Navigate to login page
+2. Enter valid credentials
+3. Press Enter key in password field	Login successful
+Dashboard displayed	Pass	Low
